@@ -67,7 +67,7 @@
     "drizzle-kit": "^0.31.10",
     "drizzle-orm": "^0.45.2",
     "embla-carousel-vue": "^8.6.0",
-    "es-toolkit": "^1.49.0",
+    "es-toolkit": "^1.53.1",
     "eslint": "^10.7.0",
     "eslint-plugin-better-tailwindcss": "^4.6.1",
     "eslint-plugin-format": "^2.0.1",
